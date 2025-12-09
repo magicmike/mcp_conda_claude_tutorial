@@ -1,3 +1,4 @@
+# This repository was directly copied to test Cursor/Claude commit skills. 
 # MCP basics with conda and Claude
 **In which Daina rapidly develops a tutorial for PyData VT (slides [here](https://docs.google.com/presentation/d/1JIWW1LB0hC44UTz869Y9ndkkRe8u7AgTV8CTPlH1H7Y/edit?usp=sharing)).**
 
